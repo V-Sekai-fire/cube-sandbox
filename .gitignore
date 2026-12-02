@@ -2,6 +2,8 @@
 engine/build/
 engine/libriscv/
 node_modules/
+__pycache__/
+*.pyc
 *.o
 *.a
 *.tsbuildinfo
