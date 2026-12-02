@@ -1,14 +1,3 @@
----
-title: Cube Sandbox
-emoji: 🔥
-colorFrom: indigo
-colorTo: yellow
-sdk: static
-app_file: index.html
-pinned: false
-license: mit
----
-
 # Cube Sandbox — hidama
 
 A networked-physics cube sandbox (Babylon.js + WebXR) over the hidama authoritative store. Grab and
